@@ -1,643 +1,2506 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Adda's portfolio — Computer Science student focused on software development and cybersecurity.">
+  <meta name="theme-color" content="#11100e">
 
-    <title>Adda | Secure Software Developer</title>
+  <title>Adda | Secure Software Developer</title>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
-
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <!-- ================= NAVIGATION ================= -->
+  <div class="scroll-progress" id="scroll-progress"></div>
 
-    <header>
-        <nav class="navbar">
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
 
-            <a href="#home" class="logo">ADDA.</a>
+      <a class="logo" href="#home">ADDA<span>.</span></a>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+      <button class="menu-toggle" id="menu-toggle"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="nav-links">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-            <button id="theme-toggle">
-                Toggle Theme
-            </button>
+      
+<ul class="nav-links" id="nav-links">
+    <li><a class="nav-link active" href="#home">Home</a></li>
+    <li><a class="nav-link" href="#about">About</a></li>
+    <li><a class="nav-link" href="#skills">Skills</a></li>
+    <li><a class="nav-link" href="#career-exploration">Career Exploration</a></li>
+    <li><a class="nav-link" href="#career">My Career</a></li>
+    <li><a class="nav-link" href="#future-prospects">Future Prospects</a></li>
+    <li><a class="nav-link" href="#skills-assessment">Skills Assessment</a></li>
+    <li><a class="nav-link" href="#development-plan">Development Plan</a></li>
+    <li><a class="nav-link" href="#reflection">Reflection</a></li>
+    <li><a class="nav-link" href="#references">References</a></li>
+    <li><a class="nav-link" href="#projects">Projects</a></li>
+    <li><a class="nav-link" href="#journey">Journey</a></li>
+    <li><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
 
-        </nav>
-    </header>
 
+      <button class="theme-toggle" id="theme-toggle" type="button">
+        <span class="theme-icon">☼</span>
+        <span class="theme-text">Light mode</span>
+      </button>
 
-    <!-- ================= MAIN CONTENT ================= -->
+    </nav>
+  </header>
 
-    <main>
+  <main>
 
-        <!-- ================= HOME SECTION ================= -->
+    <!-- HOME SECTION -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
 
-        <section class="hero" id="home">
+        <div class="hero-copy reveal">
 
-            <div class="hero-content">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span>
+            CSA30203 - SPECIAL TOPIC IN COMPUTER SCIENCE
+          </p>
 
-                <!-- Introduction -->
-                <div class="hero-text">
+          <p class="hello">Hello, I'm </p>
 
-                    <p class="hero-label">
-                        SOFTWARE DEVELOPMENT & CYBERSECURITY
-                    </p>
+          <h1>
+            Ms.Nur Rabiah
+            <br>
+            <em>Addawiah Idris.</em>
+          </h1>
 
-                    <h1>
-                        Building Software.
-                        <span>Securing the Future.</span>
-                    </h1>
+          <p class="hero-description">
+            A Computer Science student passionate about
+            creating useful digital experiences and learning
+            how to make technology more secure.
+          </p>
 
-                    <p class="hero-description">
-                        Hello, I'm Adda. A Computer Science student
-                        passionate about software development and
-                        creating secure digital solutions.
-                    </p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#projects">
+              Explore my work <span>↗</span>
+            </a>
 
-                    <a href="#projects" class="hero-btn">
-                        Explore My Work
-                    </a>
+            <a class="button button-outline" href="#contact">
+              Get in touch
+            </a>
+          </div>
 
-                </div>
+          <div class="hero-note">
+            <span class="availability-dot"></span>
+            Open to learning, collaboration and opportunities
+          </div>
 
-                <!-- Profile Photo -->
-                <div class="hero-image">
+        </div>
 
-                    <img src="assets/profile.jpg"
-                         alt="Adda Profile Photo">
+        <div class="hero-visual reveal">
 
-                </div>
+          <div class="photo-frame">
+            <img
+              src="assets/profile.jpg"
+              alt="Portrait of Adda"
+              class="profile-photo"
+            >
 
+            <span class="photo-caption">
+              CREATIVE MIND · TECH-DRIVEN FUTURE
+            </span>
+          </div>
+
+          <div class="floating-card">
+            <span class="floating-icon">✦</span>
+
+            <div>
+              <strong>Curious by nature</strong>
+              <small>Always learning something new</small>
             </div>
+          </div>
 
-        </section>
+          <span class="hero-orbit orbit-one"></span>
+          <span class="hero-orbit orbit-two"></span>
 
+        </div>
+      </div>
 
-        <!-- ================= ABOUT SECTION ================= -->
-
-        <section class="about" id="about">
-
-            <div class="about-container">
-
-                <!-- Section Label -->
-                <div class="about-label">
-
-                    <span>01 / ABOUT ME</span>
-
-                    <div class="gold-line"></div>
-
-                </div>
+      <a class="scroll-cue" href="#about">
+        <span></span>
+        SCROLL TO EXPLORE
+      </a>
+    </section>
 
 
-                <!-- Editorial Heading -->
-                <div class="about-heading">
+    
+<!-- ABOUT SECTION -->
+<section class="section about-section" id="about">
+  <div class="container">
 
-                    <h2>
-                        More Than Just
-                        <span>Writing Code.</span>
-                    </h2>
+    <div class="section-top reveal">
+      <span class="section-index">01 / ABOUT ME</span>
+      <span class="section-rule"></span>
+    </div>
 
-                    <p class="about-intro">
-                        A little introduction about the person
-                        behind the projects.
-                    </p>
+    <!-- ABOUT HEADING -->
+    <div class="about-heading reveal">
+      <h2>
+        More than just
+        <br>
+        <em>writing code.</em>
+      </h2>
 
-                </div>
+      <p>
+        Get to know the person behind the ideas,
+        creativity and technology.
+      </p>
+    </div>
 
+    <!-- INTRODUCTION -->
+    <div class="about-intro-grid">
 
-                <!-- About Description -->
-                <div class="about-body">
+      <!-- EDITORIAL QUOTE CARD -->
+      <div class="about-intro-visual reveal">
+        <span class="about-visual-number">01</span>
 
-                    <!-- Quote -->
-                    <div class="about-quote">
+        <div class="about-big-quote">
+          <span class="quote-mark">“</span>
 
-                        <span class="quote-mark">“</span>
+          <h3>
+            Curious mind.
+            <br>
+            Creative soul.
+            <br>
+            <em>Purposeful future.</em>
+          </h3>
+        </div>
 
-                        <h3>
-                            Curious mind.
-                            Creative soul.
-                            <span>Tech-driven future.</span>
-                        </h3>
+        <div class="about-visual-footer">
+          <span>NUR RABIAH ADDAWIAH IDRIS</span>
+          <span>MEET THE PERSON</span>
+        </div>
+      </div>
 
-                    </div>
+      <!-- PERSONAL INTRODUCTION -->
+      <div class="about-intro-copy reveal">
 
+        <span class="about-small-label">
+          A LITTLE INTRODUCTION
+        </span>
 
-                    <!-- Description -->
-                    <div class="about-description">
+        <h3>
+          Hello, I'm <em>Adda.</em>
+        </h3>
 
-                        <p>
-                            Hello! I'm Adda, a Computer Science student
-                            specialising in Software Development.
-                            I enjoy exploring technology, developing
-                            digital solutions and learning new skills.
-                        </p>
+        <p>
+          I'm Nur Rabiah Addawiah Idris, a Computer Science
+          student specialising in Software Development at
+          Universiti Sultan Zainal Abidin (UniSZA).
+          I enjoy exploring technology, developing digital
+          solutions and learning how applications work.
+        </p>
 
-                        <p>
-                            Beyond coding, I also have an interest in
-                            graphic design, digital marketing and
-                            content creation. These experiences allow
-                            me to combine creativity with technical
-                            knowledge.
-                        </p>
+        <p>
+          My journey started with a Diploma in Graphic Design,
+          where I developed an appreciation for visual creativity
+          and design. This background continues to influence
+          how I approach software development, combining
+          creative thinking with technical problem-solving.
+        </p>
 
-                        <p>
-                            I believe that technology is not just about
-                            building applications, but also about
-                            creating meaningful experiences and
-                            solving real-world problems.
-                        </p>
+        <p>
+          I also gained working experience in graphic design
+          and junior marketing at ByHisDaisy. This experience
+          allowed me to explore visual communication, digital
+          content and the importance of understanding an audience.
+        </p>
 
-                    </div>
+        <p>
+          As I continue my studies, I have developed a growing
+          interest in cybersecurity. I believe useful applications
+          should not only function well but also protect users
+          and their information.
+        </p>
 
-                </div>
+        <!-- CAREER DIRECTION -->
+        <div class="about-career-note">
+          <span class="career-note-icon">✦</span>
 
-
-                <!-- Education, Experience and Interests -->
-                <div class="about-details">
-
-                    <!-- Education -->
-                    <div class="detail-item">
-
-                        <span class="detail-number">01</span>
-
-                        <div>
-                            <h4>Education</h4>
-
-                            <p>
-                                Degree in Computer Science
-                                (Software Development) with Honours
-                            </p>
-                        </div>
-
-                    </div>
-
-
-                    <!-- Experience -->
-                    <div class="detail-item">
-
-                        <span class="detail-number">02</span>
-
-                        <div>
-                            <h4>Experience</h4>
-
-                            <p>
-                                Graphic Design & Junior Marketing
-                                at ByHisDaisy
-                            </p>
-                        </div>
-
-                    </div>
-
-
-                    <!-- Interests -->
-                    <div class="detail-item">
-
-                        <span class="detail-number">03</span>
-
-                        <div>
-                            <h4>Interests</h4>
-
-                            <p>
-                                Software Development, Cybersecurity
-                                & Content Creation
-                            </p>
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ================= SKILLS SECTION ================= -->
-
-        
-
-<!-- SKILLS SECTION -->
-<section class="skills" id="skills">
-
-    <div class="skills-container">
-
-        <div class="skills-heading">
-            <span class="section-label">02 / MY EXPERTISE</span>
-
-            <h2>
-                Tools That Shape
-                <span>My Ideas.</span>
-            </h2>
-
+          <div>
+            <strong>MY FUTURE DIRECTION</strong>
             <p>
-                Technologies and tools I use to turn ideas
-                into functional digital solutions.
+              Working towards becoming a
+              Secure Software Developer.
             </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- PERSONAL HIGHLIGHTS -->
+    <div class="about-highlights-heading reveal">
+      <span class="about-small-label">
+        A LITTLE MORE ABOUT ME
+      </span>
+
+      <h3>
+        What makes me <em>me.</em>
+      </h3>
+    </div>
+
+    <div class="about-highlights-grid">
+
+      <!-- HIGHLIGHT 1 -->
+      <article class="about-highlight-card reveal">
+        <span class="highlight-number">01</span>
+        <span class="highlight-icon">⌂</span>
+
+        <h4>Creative Background</h4>
+
+        <p>
+          My Graphic Design background has shaped my interest
+          in visual creativity, design and creating meaningful
+          digital experiences.
+        </p>
+
+        <span class="highlight-bottom">
+          DIPLOMA IN GRAPHIC DESIGN
+        </span>
+      </article>
+
+      <!-- HIGHLIGHT 2 -->
+      <article class="about-highlight-card reveal">
+        <span class="highlight-number">02</span>
+        <span class="highlight-icon">✧</span>
+
+        <h4>Technology Enthusiast</h4>
+
+        <p>
+          I enjoy exploring software development, mobile
+          applications, web technologies and different
+          ways to turn ideas into practical solutions.
+        </p>
+
+        <span class="highlight-bottom">
+          SOFTWARE DEVELOPMENT
+        </span>
+      </article>
+
+      <!-- HIGHLIGHT 3 -->
+      <article class="about-highlight-card reveal">
+        <span class="highlight-number">03</span>
+        <span class="highlight-icon">◇</span>
+
+        <h4>Always Learning</h4>
+
+        <p>
+          I value continuous learning and enjoy improving
+          my knowledge through academic projects, practical
+          experience and exploring new technologies.
+        </p>
+
+        <span class="highlight-bottom">
+          PERSONAL GROWTH
+        </span>
+      </article>
+
+      <!-- HIGHLIGHT 4 -->
+      <article class="about-highlight-card reveal">
+        <span class="highlight-number">04</span>
+        <span class="highlight-icon">⌁</span>
+
+        <h4>Security-minded</h4>
+
+        <p>
+          I'm interested in cybersecurity and understanding
+          how secure coding practices can help protect
+          applications and their users.
+        </p>
+
+        <span class="highlight-bottom">
+          CYBERSECURITY INTEREST
+        </span>
+      </article>
+
+    </div>
+
+  </div>
+</section>
+<!-- END ABOUT SECTION -->
+
+
+
+    <!-- SKILLS SECTION -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+
+        <div class="section-top reveal">
+          <span class="section-index">02 / MY EXPERTISE</span>
+          <span class="section-rule"></span>
+        </div>
+
+        <div class="section-heading reveal">
+
+          <h2>
+            Tools that shape
+            <br>
+            <em>my ideas.</em>
+          </h2>
+
+          <p>
+            Technologies and tools I use to turn ideas
+            into functional digital solutions.
+          </p>
+
         </div>
 
         <div class="skills-grid">
 
-            <!-- 01 Programming Languages -->
-            <div class="skill-card">
-                <span class="skill-number">01</span>
-                <h3>Programming Languages</h3>
+          <article class="skill-card reveal">
+            <span class="card-number">01</span>
+            <h3>Programming Languages</h3>
 
-                <div class="skill-list">
-                    <span>✦ Java</span>
-                    <span>✦ PHP</span>
-                    <span>✦ JavaScript</span>
-                    <span>✦ Dart</span>
-                </div>
+            <div class="tag-list">
+              <span>Java</span>
+              <span>PHP</span>
+              <span>JavaScript</span>
+              <span>Dart</span>
             </div>
+          </article>
 
-            <!-- 02 Web Development -->
-            <div class="skill-card">
-                <span class="skill-number">02</span>
-                <h3>Web Development</h3>
+          <article class="skill-card reveal">
+            <span class="card-number">02</span>
+            <h3>Web Development</h3>
 
-                <div class="skill-list">
-                    <span>✦ HTML & CSS</span>
-                    <span>✦ Bootstrap</span>
-                    <span>✦ CodeIgniter 4</span>
-                    <span>✦ MySQL</span>
-                </div>
+            <div class="tag-list">
+              <span>HTML &amp; CSS</span>
+              <span>Bootstrap</span>
+              <span>CodeIgniter 4</span>
+              <span>MySQL</span>
             </div>
+          </article>
 
-            <!-- 03 Mobile Development -->
-            <div class="skill-card">
-                <span class="skill-number">03</span>
-                <h3>Mobile Development</h3>
+          <article class="skill-card reveal">
+            <span class="card-number">03</span>
+            <h3>Mobile Development</h3>
 
-                <div class="skill-list">
-                    <span>✦ Flutter</span>
-                    <span>✦ Dart</span>
-                    <span>✦ Firebase</span>
-                    <span>✦ Android Studio</span>
-                </div>
+            <div class="tag-list">
+              <span>Flutter</span>
+              <span>Dart</span>
+              <span>Firebase</span>
+              <span>Android Studio</span>
             </div>
+          </article>
 
-            <!-- 04 Tools & Platforms -->
-            <div class="skill-card">
-                <span class="skill-number">04</span>
-                <h3>Tools & Platforms</h3>
+          <article class="skill-card reveal">
+            <span class="card-number">04</span>
+            <h3>Tools &amp; Platforms</h3>
 
-                <div class="skill-list">
-                    <span>✦ Visual Studio Code</span>
-                    <span>✦ Git & GitHub</span>
-                    <span>✦ NetBeans</span>
-                    <span>✦ Figma</span>
-                </div>
+            <div class="tag-list">
+              <span>VS Code</span>
+              <span>Git &amp; GitHub</span>
+              <span>NetBeans</span>
+              <span>Figma</span>
             </div>
+          </article>
 
         </div>
+      </div>
+    </section>
 
-    </div>
+        <!-- CAREER EXPLORATION SECTION -->
+    <section class="section career-exploration-section" id="career-exploration">
+      <div class="container">
 
-</section>
+        <div class="section-top reveal">
+          <span class="section-index">03 / CAREER EXPLORATION</span>
+          <span class="section-rule"></span>
+        </div>
 
+        <div class="section-heading reveal">
+          <h2>
+            Exploring paths
+            <br>
+            <em>in technology.</em>
+          </h2>
 
+          <p>
+            Exploring different career opportunities that
+            connect software development, application security
+            and technology.
+          </p>
+        </div>
 
-<!-- PROJECTS SECTION -->
-<section class="projects" id="projects">
+        <div class="career-exploration-grid">
 
-    <div class="projects-container">
+          <!-- CAREER OPTION 01 -->
+          <article class="career-exploration-card reveal">
+            <span class="card-number">01</span>
+            <span class="career-card-label">CAREER OPTION</span>
 
-        <!-- Section Header -->
-        <div class="projects-header">
-            <span class="section-label">03 / SELECTED WORK</span>
-
-            <h2>
-                Things I've <span>Been Building.</span>
-            </h2>
+            <h3>Secure Software Developer</h3>
 
             <p>
-                A collection of academic projects and digital
-                solutions that reflect my creativity and
-                technical journey.
+              Develops software applications while applying
+              secure coding practices to reduce vulnerabilities
+              and protect user information.
             </p>
-        </div>
 
-        <!-- Project Cards -->
-        <div class="projects-grid">
-
-            <!-- Project 1 -->
-            <div class="project-card">
-
-                <div class="project-top">
-                    <span>01 / FINAL YEAR PROJECT</span>
-                    <span class="project-status">IN DEVELOPMENT</span>
-                </div>
-
-                <div class="project-content">
-                    <h3>WardrobeWise</h3>
-
-                    <p>
-                        An AI-powered personal wardrobe management
-                        application that helps users organise their
-                        clothes, discover outfit ideas and compare
-                        potential purchases with existing items.
-                    </p>
-
-                    <div class="project-tags">
-                        <span>Flutter</span>
-                        <span>Firebase</span>
-                        <span>AI</span>
-                    </div>
-                </div>
-
-                <div class="project-footer">
-                    <span>2026 — PRESENT</span>
-                    <span class="project-arrow">↗</span>
-                </div>
-
+            <div class="career-detail">
+              <h4>Main Responsibilities</h4>
+              <p>
+                Develop, test and maintain applications,
+                identify security weaknesses and apply
+                secure programming practices.
+              </p>
             </div>
 
-
-            <!-- Project 2 -->
-            <div class="project-card">
-
-                <div class="project-top">
-                    <span>02 / MOBILE APPLICATION</span>
-                    <span class="project-status completed">
-                        COMPLETED
-                    </span>
-                </div>
-
-                <div class="project-content">
-                    <h3>AnimalAlly</h3>
-
-                    <p>
-                        A pet management application designed to
-                        organise pet information and provide a
-                        structured way to manage pet-related
-                        records and activities.
-                    </p>
-
-                    <div class="project-tags">
-                        <span>Database</span>
-                        <span>MySQL</span>
-                        <span>Mobile Development</span>
-                    </div>
-                </div>
-
-                <div class="project-footer">
-                    <span>ACADEMIC PROJECT</span>
-                    <span class="project-arrow">↗</span>
-                </div>
-
+            <div class="career-detail">
+              <h4>Technical Skills</h4>
+              <p>
+                Programming, software development,
+                database management, secure coding
+                and software testing.
+              </p>
             </div>
 
-
-            <!-- Project 3 -->
-            <div class="project-card">
-
-                <div class="project-top">
-                    <span>03 / WEB DEVELOPMENT</span>
-                    <span class="project-status completed">
-                        COMPLETED
-                    </span>
-                </div>
-
-                <div class="project-content">
-                    <h3>Smart Book Recipe</h3>
-
-                    <p>
-                        A web-based recipe management system that
-                        allows users to create, view, edit and
-                        manage their favourite recipes.
-                    </p>
-
-                    <div class="project-tags">
-                        <span>PHP</span>
-                        <span>CodeIgniter 4</span>
-                        <span>MySQL</span>
-                    </div>
-                </div>
-
-                <div class="project-footer">
-                    <span>WEB APPLICATION</span>
-                    <span class="project-arrow">↗</span>
-                </div>
-
+            <div class="career-detail">
+              <h4>Personal Skills</h4>
+              <p>
+                Problem-solving, analytical thinking,
+                attention to detail and teamwork.
+              </p>
             </div>
 
-        </div>
-
-    </div>
-
-</section>
-
-
-
-
-        <!-- ================= PROJECTS SECTION ================= -->
-
-        <section class="projects" id="projects">
-
-            <div class="section-container">
-
-                <div class="section-label">
-                    <span>03 / SELECTED WORK</span>
-                </div>
-
-                <h2>
-                    My Creative
-                    <span>Projects.</span>
-                </h2>
-
-                <p>
-                    A collection of my academic and personal
-                    software development projects.
-                </p>
-
-
-                <!-- Project Cards -->
-                <div class="projects-grid">
-
-                    <div class="project-card">
-
-                        <span class="project-number">01</span>
-
-                        <h3>WardrobeWise</h3>
-
-                        <p>
-                            An AI-powered personal wardrobe management
-                            and virtual outfit styling mobile application.
-                        </p>
-
-                        <span class="project-category">
-                            Flutter | AI | Firebase
-                        </span>
-
-                    </div>
-
-
-                    <div class="project-card">
-
-                        <span class="project-number">02</span>
-
-                        <h3>Smart Book Recipe</h3>
-
-                        <p>
-                            A web-based recipe management system
-                            that allows users to explore and manage recipes.
-                        </p>
-
-                        <span class="project-category">
-                            PHP | CodeIgniter | MySQL
-                        </span>
-
-                    </div>
-
-
-                    <div class="project-card">
-
-                        <span class="project-number">03</span>
-
-                        <h3>AnimalAlly</h3>
-
-                        <p>
-                            An animal-related management system
-                            designed to support pet management activities.
-                        </p>
-
-                        <span class="project-category">
-                            Web Development | Database
-                        </span>
-
-                    </div>
-
-                </div>
-
+            <div class="career-detail">
+              <h4>Qualifications</h4>
+              <p>
+                Degree in Computer Science, Software
+                Engineering or a related field.
+              </p>
             </div>
 
-        </section>
+            <div class="career-detail">
+              <h4>Possible Industries</h4>
+              <p>
+                Software companies, financial technology,
+                healthcare technology and IT services.
+              </p>
+            </div>
+
+            <div class="career-detail">
+              <h4>Career Progression</h4>
+              <p>
+                Junior Software Developer → Software Developer
+                → Senior Secure Software Developer.
+              </p>
+            </div>
+
+          </article>
 
 
-        <!-- ================= CONTACT SECTION ================= -->
+          <!-- CAREER OPTION 02 -->
+          <article class="career-exploration-card reveal">
+            <span class="card-number">02</span>
+            <span class="career-card-label">CAREER OPTION</span>
 
-        
-<!-- CONTACT SECTION -->
-<section class="contact" id="contact">
-
-    <div class="contact-container">
-
-        <!-- Section Label -->
-        <div class="contact-label">
-            <span>04 / GET IN TOUCH</span>
-            <div class="gold-line"></div>
-        </div>
-
-        <!-- Contact Heading -->
-        <div class="contact-heading">
-            <h2>
-                Let's Create
-                <span>Something Meaningful.</span>
-            </h2>
+            <h3>Application Security Engineer</h3>
 
             <p>
-                I'm always open to new opportunities,
-                collaborations and interesting conversations.
-                Feel free to get in touch!
+              Focuses on identifying and reducing security
+              risks in software applications throughout
+              the development process.
             </p>
-        </div>
 
-        <!-- Contact Content -->
-        <div class="contact-content">
-
-            <div class="contact-message">
-                <span class="contact-number">01</span>
-
-                <h3>
-                    Have a project
-                    <span>in mind?</span>
-                </h3>
-
-                <p>
-                    Whether it's software development,
-                    cybersecurity or creative digital projects,
-                    I'd love to hear from you.
-                </p>
-
-                <a href="mailto:dawiahahah@gmail.com"
-                   class="contact-btn">
-                    Let's Talk
-                    <span>↗</span>
-                </a>
+            <div class="career-detail">
+              <h4>Main Responsibilities</h4>
+              <p>
+                Perform security assessments, identify
+                application vulnerabilities and recommend
+                security improvements.
+              </p>
             </div>
 
-            <!-- Contact Information -->
-            <div class="contact-information">
-
-                <div class="contact-item">
-                    <span>EMAIL</span>
-                    <a href="mailto:dawiahahah@gmail.com">
-                        dawiahahah@gmail.com
-                    </a>
-                </div>
-
-                <div class="contact-item">
-                    <span>LOCATION</span>
-                    <p>Terengganu, Malaysia</p>
-                </div>
-
-                <div class="contact-item">
-                    <span>SOCIAL MEDIA</span>
-
-                    <div class="social-links">
-                        <a href="#" target="_blank">LinkedIn ↗</a>
-                        <a href="#" target="_blank">GitHub ↗</a>
-                        <a href="addaaduu" target="_blank">Instagram ↗</a>
-                    </div>
-                </div>
-
+            <div class="career-detail">
+              <h4>Technical Skills</h4>
+              <p>
+                Application security, vulnerability assessment,
+                secure coding, web security and security testing.
+              </p>
             </div>
 
-        </div>
+            <div class="career-detail">
+              <h4>Personal Skills</h4>
+              <p>
+                Critical thinking, problem-solving,
+                communication and attention to detail.
+              </p>
+            </div>
 
-        <!-- Closing Quote -->
-        <div class="contact-quote">
+            <div class="career-detail">
+              <h4>Qualifications</h4>
+              <p>
+                Degree in Computer Science, Cybersecurity,
+                Software Engineering or a related field.
+              </p>
+            </div>
+
+            <div class="career-detail">
+              <h4>Possible Industries</h4>
+              <p>
+                Cybersecurity companies, banking,
+                technology companies and government agencies.
+              </p>
+            </div>
+
+            <div class="career-detail">
+              <h4>Career Progression</h4>
+              <p>
+                Junior Security Analyst → Application Security
+                Engineer → Senior Security Engineer.
+              </p>
+            </div>
+
+          </article>
+
+
+          <!-- CAREER OPTION 03 -->
+          <article class="career-exploration-card reveal">
+            <span class="card-number">03</span>
+            <span class="career-card-label">CAREER OPTION</span>
+
+            <h3>DevSecOps Engineer</h3>
+
             <p>
-                "Building today, securing tomorrow."
+              Integrates security practices into software
+              development and operations to support
+              secure and reliable software delivery.
             </p>
+
+            <div class="career-detail">
+              <h4>Main Responsibilities</h4>
+              <p>
+                Integrate security checks into development
+                pipelines, automate testing and monitor
+                application security.
+              </p>
+            </div>
+
+            <div class="career-detail">
+              <h4>Technical Skills</h4>
+              <p>
+                CI/CD, automation, cloud platforms,
+                containerisation, scripting and security tools.
+              </p>
+            </div>
+
+            <div class="career-detail">
+              <h4>Personal Skills</h4>
+              <p>
+                Collaboration, adaptability, analytical
+                thinking and continuous learning.
+              </p>
+            </div>
+
+            <div class="career-detail">
+              <h4>Qualifications</h4>
+              <p>
+                Degree in Computer Science, Software
+                Engineering, IT or a related field.
+              </p>
+            </div>
+
+            <div class="career-detail">
+              <h4>Possible Industries</h4>
+              <p>
+                Cloud computing, software development,
+                technology services and enterprise IT.
+              </p>
+            </div>
+
+            <div class="career-detail">
+              <h4>Career Progression</h4>
+              <p>
+                Junior DevOps Engineer → DevSecOps Engineer
+                → Senior DevSecOps Engineer.
+              </p>
+            </div>
+
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- MY CAREER SECTION -->
+    <section class="section career-section" id="career">
+      <div class="container">
+
+        <div class="section-top reveal">
+          <span class="section-index">04 / MY CAREER</span>
+          <span class="section-rule"></span>
         </div>
 
+        <div class="section-heading reveal">
+          <h2>
+            The future
+            <br>
+            <em>I'm working towards.</em>
+          </h2>
+
+          <p>
+            My career aspiration is to combine my interest
+            in software development with the importance
+            of application security.
+          </p>
+        </div>
+
+        <div class="career-feature reveal">
+
+          <div class="career-feature-content">
+            <span class="career-feature-label">
+              MY CHOSEN CAREER
+            </span>
+
+            <h3>
+              Secure Software
+              <br>
+              <em>Developer.</em>
+            </h3>
+
+            <p>
+              I aspire to become a Secure Software Developer
+              because I enjoy designing and developing software
+              applications while understanding the importance of
+              protecting them from security threats. My background
+              in Computer Science has introduced me to programming,
+              database management and application development,
+              which motivates me to explore how security can be
+              integrated into every stage of software development.
+            </p>
+
+            <p>
+              I am particularly interested in secure coding,
+              application security and network security. I want
+              to understand how vulnerabilities such as unauthorised
+              access, data breaches and insecure communication can
+              affect software systems. My goal is to develop reliable
+              applications that not only meet users' needs but also
+              protect their data, privacy and digital interactions.
+            </p>
+
+            <a href="#contact" class="button button-gold">
+              Connect with me <span>↗</span>
+            </a>
+          </div>
+
+          <div class="career-feature-visual">
+            <div class="career-visual-circle">
+              <span class="career-visual-icon">⌘</span>
+              <span class="career-visual-small">BUILD</span>
+              <span class="career-visual-large">SECURE</span>
+              <span class="career-visual-small">PROTECT</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+<!-- FUTURE PROSPECTS SECTION -->
+<section class="section future-section" id="future-prospects">
+  <div class="container">
+
+    <div class="section-top reveal">
+      <span class="section-index">05 / FUTURE PROSPECTS</span>
+      <span class="section-rule"></span>
     </div>
 
-</section>
+    <div class="section-heading reveal">
+      <h2>
+        Where I see
+        <br>
+        <em>my future.</em>
+      </h2>
 
-    <!-- ================= FOOTER ================= -->
+      <p>
+        Exploring future opportunities, industry expectations
+        and professional growth in secure software development.
+      </p>
+    </div>
 
-    <footer>
+    <div class="future-intro reveal">
+      <span class="future-label">MY CAREER OUTLOOK</span>
+
+      <h3>
+        Building a career at the intersection of
+        <em>software and security.</em>
+      </h3>
+
+      <p>
+        As technology continues to develop, the demand for
+        secure and reliable software becomes increasingly
+        important. I aim to build my career as a Secure
+        Software Developer by strengthening my programming
+        knowledge and understanding of software security.
+      </p>
+    </div>
+
+    <div class="future-grid">
+
+      <article class="future-card reveal">
+        <span class="future-number">01</span>
+        <span class="future-icon">✦</span>
+
+        <h3>Industry Opportunities</h3>
 
         <p>
-            © 2026 Adda. All Rights Reserved.
+          I am interested in opportunities within software
+          development companies, financial technology,
+          cybersecurity services and other industries
+          that require secure digital solutions.
+        </p>
+      </article>
+
+      <article class="future-card reveal">
+        <span class="future-number">02</span>
+        <span class="future-icon">◇</span>
+
+        <h3>Professional Growth</h3>
+
+        <p>
+          I plan to gain practical experience through
+          internships, entry-level positions, professional
+          training and continuous learning in software
+          development and application security.
+        </p>
+      </article>
+
+      <article class="future-card reveal">
+        <span class="future-number">03</span>
+        <span class="future-icon">⌘</span>
+
+        <h3>Long-Term Direction</h3>
+
+        <p>
+          My long-term ambition is to become an experienced
+          software professional who can take on greater
+          responsibilities, contribute to secure software 
+          architecture and guide the development of reliable
+          applications. I also aim to continuously improve my
+          expertise as technology and cybersecurity challenges
+          evolve.
+        </p>
+      </article>
+
+    </div>
+
+  </div>
+</section>
+<!-- END FUTURE PROSPECTS -->
+
+
+<!-- TRANSFERABLE SKILLS & COMPETENCY GAPS -->
+<section class="section assessment-section" id="skills-assessment">
+
+  <div class="container">
+
+    <div class="section-top reveal">
+      <span class="section-index">06 / SKILLS ASSESSMENT</span>
+      <span class="section-rule"></span>
+    </div>
+
+    <div class="section-heading reveal">
+      <h2>
+        Knowing my strengths,
+        <br>
+        <em>growing beyond them.</em>
+      </h2>
+
+      <p>
+        Identifying my current capabilities, transferable
+        skills and areas that require further development
+        to achieve my career goal.
+      </p>
+    </div>
+
+
+    <!-- INTRODUCTION -->
+    <div class="assessment-intro reveal">
+
+      <span class="assessment-label">SELF-ASSESSMENT</span>
+
+      <h3>
+        My current skills and
+        <em>areas for improvement.</em>
+      </h3>
+
+      <p>
+        Through my academic studies, software development
+        projects and previous work experience, I have
+        developed a combination of technical and transferable
+        skills. However, I recognise that becoming a Secure
+        Software Developer requires continuous learning,
+        particularly in application security and secure
+        coding practices.
+      </p>
+
+    </div>
+
+
+    <!-- CURRENT SKILLS -->
+    <div class="assessment-subheading reveal">
+      <span>01 / CURRENT CAPABILITIES</span>
+      <h3>Skills I have developed</h3>
+    </div>
+
+
+    <div class="assessment-grid">
+
+      <!-- TECHNICAL SKILLS -->
+      <article class="assessment-card reveal">
+
+        <span class="assessment-number">A</span>
+
+        <h4>Technical Skills</h4>
+
+        <ul>
+          <li>Programming with Java, PHP and Dart.</li>
+          <li>Mobile application development using Flutter.</li>
+          <li>Web development using HTML, CSS and CodeIgniter 4.</li>
+          <li>Database management using MySQL and Firebase.</li>
+          <li>Using GitHub and development tools for project work.</li>
+        </ul>
+
+        <div class="assessment-evidence">
+          <strong>Supporting Evidence</strong>
+          <p>
+            WardrobeWise, AnimalAlly and Smart Book Recipe
+            academic projects.
+          </p>
+        </div>
+
+      </article>
+
+
+      <!-- COMMUNICATION -->
+      <article class="assessment-card reveal">
+
+        <span class="assessment-number">B</span>
+
+        <h4>Communication Skills</h4>
+
+        <ul>
+          <li>Presenting academic projects and ideas.</li>
+          <li>Communicating with team members during group assignments.</li>
+          <li>Explaining project features and technical concepts.</li>
+          <li>Communicating professionally through work activities.</li>
+        </ul>
+
+        <div class="assessment-evidence">
+          <strong>Supporting Evidence</strong>
+          <p>
+            University project presentations and
+            Graphic Design &amp; Junior Marketing experience
+            at ByHisDaisy.
+          </p>
+        </div>
+
+      </article>
+
+
+      <!-- TEAMWORK -->
+      <article class="assessment-card reveal">
+
+        <span class="assessment-number">C</span>
+
+        <h4>Teamwork &amp; Collaboration</h4>
+
+        <ul>
+          <li>Working with others to complete group projects.</li>
+          <li>Sharing responsibilities and project tasks.</li>
+          <li>Coordinating ideas and contributing to discussions.</li>
+          <li>Adapting to different working styles.</li>
+        </ul>
+
+        <div class="assessment-evidence">
+          <strong>Supporting Evidence</strong>
+          <p>
+            Group-based academic projects and
+            previous work experience.
+          </p>
+        </div>
+
+      </article>
+
+
+      <!-- CREATIVITY -->
+      <article class="assessment-card reveal">
+
+        <span class="assessment-number">D</span>
+
+        <h4>Creativity &amp; Problem-Solving</h4>
+
+        <ul>
+          <li>Designing user-friendly application interfaces.</li>
+          <li>Identifying and resolving development issues.</li>
+          <li>Applying creative ideas to project solutions.</li>
+          <li>Combining design knowledge with software development.</li>
+        </ul>
+
+        <div class="assessment-evidence">
+          <strong>Supporting Evidence</strong>
+          <p>
+            Graphic Design diploma background and
+            WardrobeWise interface development.
+          </p>
+        </div>
+
+      </article>
+
+    </div>
+
+
+    <!-- COMPETENCY GAPS -->
+    <div class="assessment-subheading reveal">
+
+      <span>02 / COMPETENCY GAPS</span>
+
+      <h3>What I need to improve</h3>
+
+      <p>
+        Although I have developed a foundation in software
+        development, several competencies require further
+        improvement before I can confidently pursue my
+        selected career.
+      </p>
+
+    </div>
+
+
+    <div class="gap-table-wrapper reveal">
+
+      <table class="gap-table">
+
+        <thead>
+          <tr>
+            <th>Required Competency</th>
+            <th>Current Capability</th>
+            <th>Identified Gap</th>
+            <th>Improvement Action</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>
+              <strong>Secure Coding</strong>
+            </td>
+
+            <td>
+              Basic programming and application development
+              knowledge.
+            </td>
+
+            <td>
+              Limited practical experience applying
+              secure coding principles.
+            </td>
+
+            <td>
+              Study secure coding guidelines and practise
+              identifying common coding vulnerabilities.
+            </td>
+          </tr>
+
+
+          <tr>
+            <td>
+              <strong>Application Security Testing</strong>
+            </td>
+
+            <td>
+              Experience developing and testing application
+              functionality.
+            </td>
+
+            <td>
+              Need more experience with security testing
+              methods and tools.
+            </td>
+
+            <td>
+              Practise application security testing in
+              controlled learning environments.
+            </td>
+          </tr>
+
+
+          <tr>
+            <td>
+              <strong>Network Security</strong>
+            </td>
+
+            <td>
+              Academic exposure to computer networking
+              concepts.
+            </td>
+
+            <td>
+              Need stronger practical understanding of
+              network threats and protection.
+            </td>
+
+            <td>
+              Strengthen networking fundamentals and
+              learn common network security practices.
+            </td>
+          </tr>
+
+
+          <tr>
+            <td>
+              <strong>Security Tools &amp; Technologies</strong>
+            </td>
+
+            <td>
+              Familiar with software development tools
+              and platforms.
+            </td>
+
+            <td>
+              Limited hands-on experience with
+              professional security tools.
+            </td>
+
+            <td>
+              Explore appropriate security tools through
+              guided labs and practical exercises.
+            </td>
+          </tr>
+
+
+          <tr>
+            <td>
+              <strong>Professional Experience</strong>
+            </td>
+
+            <td>
+              Academic project experience and previous
+              workplace exposure.
+            </td>
+
+            <td>
+              Need more experience in a professional
+              software development environment.
+            </td>
+
+            <td>
+              Apply for software development internships
+              and participate in practical projects.
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+
+    <!-- SELF DEVELOPMENT STATEMENT -->
+    <div class="assessment-closing reveal">
+
+      <span class="assessment-label">MY COMMITMENT</span>
+
+      <p>
+        I understand that becoming a Secure Software Developer
+        requires more than programming knowledge. I am committed
+        to improving my technical abilities, gaining practical
+        security experience and developing the professional
+        skills needed to contribute to secure software solutions.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- END TRANSFERABLE SKILLS & COMPETENCY GAPS -->
+
+
+<!-- PERSONAL CAREER DEVELOPMENT PLAN -->
+<section class="section development-section" id="development-plan">
+
+  <div class="container">
+
+    <div class="section-top reveal">
+      <span class="section-index">07 / DEVELOPMENT PLAN</span>
+      <span class="section-rule"></span>
+    </div>
+
+    <div class="section-heading reveal">
+      <h2>
+        Planning my path,
+        <br>
+        <em>shaping my future.</em>
+      </h2>
+
+      <p>
+        A personal development roadmap outlining the goals,
+        actions and learning experiences that will help me
+        progress towards becoming a Secure Software Developer.
+      </p>
+    </div>
+
+
+    <!-- CAREER GOAL -->
+    <div class="development-intro reveal">
+
+      <span class="development-label">MY CAREER OBJECTIVE</span>
+
+      <h3>
+        Becoming a
+        <em>Secure Software Developer.</em>
+      </h3>
+
+      <p>
+        My main objective is to develop the technical knowledge,
+        practical experience and professional competencies
+        required to design, develop and maintain secure software
+        applications. I aim to strengthen my foundation through
+        continuous learning, hands-on practice and industry exposure.
+      </p>
+
+    </div>
+
+
+    <!-- DEVELOPMENT ROADMAP -->
+    <div class="development-roadmap">
+
+      <!-- PHASE 01 -->
+      <article class="development-phase reveal">
+
+        <div class="phase-marker">
+          <span>01</span>
+        </div>
+
+        <div class="phase-content">
+
+          <div class="phase-top">
+            <span class="phase-period">SHORT-TERM GOAL</span>
+            <span class="phase-status">DURING DEGREE</span>
+          </div>
+
+          <h3>Strengthen My Technical Foundation</h3>
+
+          <p>
+            Improve my existing programming and software
+            development knowledge while building a stronger
+            understanding of software security fundamentals.
+          </p>
+
+          <div class="phase-details">
+
+            <div>
+              <strong>Development Actions</strong>
+              <ul>
+                <li>Improve programming skills in Java, PHP and Dart.</li>
+                <li>Study secure coding principles and common software vulnerabilities.</li>
+                <li>Strengthen knowledge of networking and database security.</li>
+                <li>Practise identifying and resolving application errors.</li>
+              </ul>
+            </div>
+
+            <div>
+              <strong>Expected Evidence</strong>
+              <ul>
+                <li>Improved academic and project performance.</li>
+                <li>Documented programming and security exercises.</li>
+                <li>Updated technical project portfolio.</li>
+              </ul>
+            </div>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- PHASE 02 -->
+      <article class="development-phase reveal">
+
+        <div class="phase-marker">
+          <span>02</span>
+        </div>
+
+        <div class="phase-content">
+
+          <div class="phase-top">
+            <span class="phase-period">MEDIUM-TERM GOAL</span>
+            <span class="phase-status">AFTER GRADUATION</span>
+          </div>
+
+          <h3>Gain Practical Industry Experience</h3>
+
+          <p>
+            Apply my academic knowledge in a professional
+            environment and gain practical experience in
+            software development and security-related tasks.
+          </p>
+
+          <div class="phase-details">
+
+            <div>
+              <strong>Development Actions</strong>
+              <ul>
+                <li>Apply for software development or application security internships and entry-level opportunities.</li>
+                <li>Participate in practical software development projects.</li>
+                <li>Learn to use relevant software testing and security tools.</li>
+                <li>Seek feedback from experienced developers and mentors.</li>
+              </ul>
+            </div>
+
+            <div>
+              <strong>Expected Evidence</strong>
+              <ul>
+                <li>Internship or workplace experience.</li>
+                <li>Completed practical software projects.</li>
+                <li>Improved professional and technical portfolio.</li>
+              </ul>
+            </div>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- PHASE 03 -->
+      <article class="development-phase reveal">
+
+        <div class="phase-marker">
+          <span>03</span>
+        </div>
+
+        <div class="phase-content">
+
+          <div class="phase-top">
+            <span class="phase-period">LONG-TERM GOAL</span>
+            <span class="phase-status">CAREER DEVELOPMENT</span>
+          </div>
+
+          <h3>Establish My Career in Secure Software Development</h3>
+
+          <p>
+            Progress towards becoming a competent Secure
+            Software Developer by applying security practices
+            throughout the software development lifecycle.
+          </p>
+
+          <div class="phase-details">
+
+            <div>
+              <strong>Development Actions</strong>
+              <ul>
+                <li>Build experience in secure application development.</li>
+                <li>Develop stronger knowledge of vulnerability assessment and security testing.</li>
+                <li>Explore relevant professional certifications and training.</li>
+                <li>Keep up with emerging security threats and technologies.</li>
+              </ul>
+            </div>
+
+            <div>
+              <strong>Expected Evidence</strong>
+              <ul>
+                <li>Professional experience in software development.</li>
+                <li>Relevant training or certification achievements.</li>
+                <li>Demonstrated ability to apply secure development practices.</li>
+              </ul>
+            </div>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+
+    <!-- SKILL DEVELOPMENT PRIORITIES -->
+    <div class="development-priorities reveal">
+
+      <div class="development-priorities-heading">
+        <span class="development-label">CONTINUOUS IMPROVEMENT</span>
+        <h3>My learning priorities</h3>
+      </div>
+
+      <div class="priority-grid">
+
+        <div class="priority-item">
+          <span>01</span>
+          <div>
+            <strong>Secure Coding</strong>
+            <p>Practise writing code that reduces common security risks.</p>
+          </div>
+        </div>
+
+        <div class="priority-item">
+          <span>02</span>
+          <div>
+            <strong>Security Testing</strong>
+            <p>Develop practical skills in testing and identifying vulnerabilities.</p>
+          </div>
+        </div>
+
+        <div class="priority-item">
+          <span>03</span>
+          <div>
+            <strong>Network Security</strong>
+            <p>Understand network threats, protection and secure communication.</p>
+          </div>
+        </div>
+
+        <div class="priority-item">
+          <span>04</span>
+          <div>
+            <strong>Professional Development</strong>
+            <p>Improve communication, teamwork and problem-solving abilities.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- COMMITMENT -->
+    <div class="development-closing reveal">
+
+      <span class="development-label">MY COMMITMENT</span>
+
+      <p>
+        I believe that career development is a continuous
+        process. By setting realistic goals, improving my
+        competencies and gaining practical experience,
+        I will work towards becoming a responsible and
+        capable Secure Software Developer.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- END PERSONAL CAREER DEVELOPMENT PLAN -->
+
+
+<!-- ================= PERSONAL REFLECTION ================= -->
+<section class="section reflection-section" id="reflection">
+    <div class="container">
+
+        <div class="section-top reveal">
+            <span class="section-index">09 / PERSONAL REFLECTION</span>
+            <span class="section-line"></span>
+            <span class="section-note">My Learning Journey</span>
+        </div>
+
+        <div class="section-heading reveal">
+            <h2>Looking back,<br><em>moving forward.</em></h2>
+            <p>
+                Reflecting on my academic journey, experiences,
+                strengths and future aspirations.
+            </p>
+        </div>
+
+        <div class="reflection-content">
+
+            <div class="reflection-main reveal">
+                <span class="reflection-label">MY REFLECTION</span>
+
+                <p>
+                    My academic journey has allowed me to explore different
+                    areas of creativity and technology. I began with a
+                    Diploma in Graphic Design, where I developed my
+                    creativity, visual communication and attention to detail.
+                    Continuing my studies in Computer Science has expanded
+                    my knowledge of programming, software development and
+                    problem-solving.
+                </p>
+
+                <p>
+                    Throughout my degree, I have gained practical experience
+                    through academic projects involving mobile application
+                    development, web-based systems, database management and
+                    software design. These projects have helped me understand
+                    the importance of planning, teamwork, testing and
+                    continuous improvement when developing software.
+                </p>
+
+                <p>
+                    As I explore my future career, I have become increasingly
+                    interested in secure software development. I understand
+                    that building functional software is not enough.
+                    Applications must also protect user information, reduce
+                    security risks and provide reliable experiences.
+                </p>
+
+                <p>
+                    I recognise that I still need to strengthen my knowledge
+                    of secure coding, application security testing and
+                    network security. These areas represent opportunities
+                    for me to improve through further learning, practical
+                    projects and professional development.
+                </p>
+
+                <p>
+                    Moving forward, I aim to combine my software development
+                    knowledge with security awareness to become a responsible
+                    and competent Secure Software Developer. I believe that
+                    continuous learning and practical experience will be
+                    essential in achieving this goal.
+                </p>
+            </div>
+
+            <div class="reflection-side reveal">
+
+                <div class="reflection-card">
+                    <span class="reflection-number">01</span>
+                    <h3>What I have gained</h3>
+                    <p>
+                        Programming knowledge, database experience,
+                        teamwork, creativity and problem-solving skills.
+                    </p>
+                </div>
+
+                <div class="reflection-card">
+                    <span class="reflection-number">02</span>
+                    <h3>What I need to improve</h3>
+                    <p>
+                        Secure coding practices, security testing,
+                        network security knowledge and industry exposure.
+                    </p>
+                </div>
+
+                <div class="reflection-card">
+                    <span class="reflection-number">03</span>
+                    <h3>What comes next</h3>
+                    <p>
+                        Build practical security skills, strengthen my
+                        technical foundation and prepare for a career
+                        in secure software development.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="reflection-quote reveal">
+            <span class="quote-mark">“</span>
+            <p>
+                My goal is not only to develop software that works,
+                but to create software that users can trust.
+            </p>
+            <span class="quote-caption">MY CAREER ASPIRATION</span>
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- ================= EVIDENCE & REFERENCES ================= -->
+<section class="section evidence-section" id="references">
+    <div class="container">
+
+        <div class="section-top reveal">
+            <span class="section-index">10 / EVIDENCE & REFERENCES</span>
+            <span class="section-line"></span>
+            <span class="section-note">Supporting Materials</span>
+        </div>
+
+        <div class="section-heading reveal">
+            <h2>Evidence behind<br><em>my journey.</em></h2>
+            <p>
+                Selected evidence of my academic background,
+                projects and professional experience.
+            </p>
+        </div>
+
+        <!-- EVIDENCE CARDS -->
+        <div class="evidence-grid">
+
+            <!-- ACADEMIC BACKGROUND -->
+            <article class="evidence-card reveal">
+                <span class="evidence-number">01</span>
+                <div class="evidence-icon">✦</div>
+
+                <h3>Academic Background</h3>
+
+                <p>
+                    My academic achievements in Graphic Design
+                    and Computer Science.
+                </p>
+
+                <a href="#journey" class="evidence-link">
+                    View Education →
+                </a>
+
+                <span class="evidence-tag">Academic Evidence</span>
+            </article>
+
+            <!-- SOFTWARE PROJECTS -->
+            <article class="evidence-card reveal">
+                <span class="evidence-number">02</span>
+                <div class="evidence-icon">⌘</div>
+
+                <h3>Software Projects</h3>
+
+                <p>
+                    Academic projects in mobile applications,
+                    web development and database management.
+                </p>
+
+                <a href="#projects" class="evidence-link">
+                    Explore Projects →
+                </a>
+
+                <span class="evidence-tag">Project Evidence</span>
+            </article>
+
+            <!-- WORK EXPERIENCE -->
+            <article class="evidence-card reveal">
+                <span class="evidence-number">03</span>
+                <div class="evidence-icon">✧</div>
+
+                <h3>Work Experience</h3>
+
+                <p>
+                    My experience in graphic design and
+                    junior marketing at ByHisDaisy.
+                </p>
+
+                <a href="#journey" class="evidence-link">
+                    View Experience →
+                </a>
+
+                <span class="evidence-tag">Professional Evidence</span>
+            </article>
+
+        </div>
+
+        <!-- REFERENCES -->
+        <div class="references-area reveal">
+
+            <div class="references-heading">
+                <span class="reflection-label">REFERENCE MATERIALS</span>
+
+                <h3>Further reading.</h3>
+
+                <p>
+                    Professional resources on secure software
+                    development and cybersecurity.
+                </p>
+            </div>
+
+            <div class="reference-list">
+
+                <a href="https://owasp.org/www-project-top-ten/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="reference-item">
+
+                    <span class="reference-number">01</span>
+
+                    <span class="reference-details">
+                        <strong>OWASP Foundation</strong>
+                        <small>OWASP Top 10 – Web Application Security Risks</small>
+                    </span>
+
+                    <span class="reference-arrow">↗</span>
+                </a>
+
+                <a href="https://csrc.nist.gov/pubs/sp/800/218/final"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="reference-item">
+
+                    <span class="reference-number">02</span>
+
+                    <span class="reference-details">
+                        <strong>National Institute of Standards and Technology</strong>
+                        <small>Secure Software Development Framework (SSDF)</small>
+                    </span>
+
+                    <span class="reference-arrow">↗</span>
+                </a>
+
+                <a href="https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="reference-item">
+
+                    <span class="reference-number">03</span>
+
+                    <span class="reference-details">
+                        <strong>National Institute of Standards and Technology</strong>
+                        <small>NICE Workforce Framework for Cybersecurity</small>
+                    </span>
+
+                    <span class="reference-arrow">↗</span>
+                </a>
+
+                <a href="https://www.cisa.gov/securebydesign"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="reference-item">
+
+                    <span class="reference-number">04</span>
+
+                    <span class="reference-details">
+                        <strong>Cybersecurity and Infrastructure Security Agency</strong>
+                        <small>Secure by Design</small>
+                    </span>
+
+                    <span class="reference-arrow">↗</span>
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+    
+<!-- PROJECTS SECTION -->
+<section class="section projects-section" id="projects">
+  <div class="container">
+
+    <div class="section-top reveal">
+      <span class="section-index">11 / SELECTED WORK</span>
+      <span class="section-rule"></span>
+    </div>
+
+    <div class="section-heading projects-heading reveal">
+      <div>
+        <h2>
+          Things I've
+          <br>
+          <em>been building.</em>
+        </h2>
+      </div>
+
+      <p>
+        A collection of academic projects and digital
+        solutions that reflect my creativity and
+        technical journey.
+      </p>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- PROJECT 01: WARDROBEWISE -->
+      <article class="project-card reveal">
+
+        <div class="project-visual wardrobe-visual">
+          <span class="project-number">01</span>
+          <span class="project-visual-label">MOBILE APPLICATION</span>
+
+          <div class="project-screenshots">
+            <img src="assets/workss/wardrobe1.png" alt="WardrobeWise home screen">
+            <img src="assets/workss/wardrobe2.png" alt="WardrobeWise outfit styling screen">
+            <img src="assets/workss/wardrobe3.png" alt="WardrobeWise profile screen">
+          </div>
+
+          <span class="project-status">IN DEVELOPMENT</span>
+        </div>
+
+        <div class="project-content">
+          <span class="project-category">FINAL YEAR PROJECT</span>
+
+          <h3>WardrobeWise</h3>
+
+          <p>
+            An AI-powered wardrobe management and virtual
+            outfit styling mobile application designed
+            to help users organise clothes, plan outfits
+            and compare fashion purchases.
+          </p>
+
+          <div class="project-feature-list">
+            <span>Wardrobe Management</span>
+            <span>AI Image Processing</span>
+            <span>Outfit Suggestions</span>
+            <span>Outfit Planning</span>
+            <span>Smart Purchase Comparison</span>
+          </div>
+
+          <div class="project-tech">
+            <span>Flutter</span>
+            <span>Dart</span>
+            <span>Firebase</span>
+          </div>
+
+          <p class="project-note">
+            Currently in development and prototype planning.
+          </p>
+        </div>
+
+      </article>
+
+
+      <!-- PROJECT 02: ANIMALALLY -->
+      <article class="project-card reveal">
+
+        <div class="project-visual animalally-visual">
+          <span class="project-number">02</span>
+          <span class="project-visual-label">MOBILE APPLICATION</span>
+
+          <div class="project-screenshots">
+            <img src="assets/workss/pet1.png" alt="AnimalAlly home screen">
+            <img src="assets/workss/pet2.png" alt="AnimalAlly pet listing screen">
+            <img src="assets/workss/pet3.png" alt="AnimalAlly adoption application screen">
+          </div>
+
+        </div>
+
+        <div class="project-content">
+          <span class="project-category">GROUP PROJECT</span>
+
+          <h3>AnimalAlly</h3>
+
+          <p>
+            A pet adoption management system developed
+            to support the management of pet information
+            and adoption-related activities.
+          </p>
+
+          <div class="project-feature-list">
+            <span>Pet Information Management</span>
+            <span>Admin Login</span>
+            <span>Database Integration</span>
+            <span>Adoption Management</span>
+          </div>
+
+          <div class="project-tech">
+            <span>Kotlin</span>
+            <span>Android Studio</span>
+            <span>Firebase</span>
+            <span>MySQL</span>
+          </div>
+        </div>
+
+      </article>
+
+
+      <!-- PROJECT 03: SMART BOOK RECIPE -->
+      <article class="project-card reveal">
+
+        <div class="project-visual recipe-visual">
+          <span class="project-number">03</span>
+          <span class="project-visual-label">WEB APPLICATION</span>
+
+          <div class="project-screenshots">
+            <img src="assets/workss/recipe1.png" alt="Smart Recipe Book home screen">
+            <img src="assets/workss/recipe2.png" alt="Smart Recipe Book add recipe screen">
+            <img src="assets/workss/recipe3.png" alt="Smart Recipe Book recipe listing screen">
+          </div>
+
+        </div>
+
+        <div class="project-content">
+          <span class="project-category">WEB DEVELOPMENT PROJECT</span>
+
+          <h3>Smart Book Recipe</h3>
+
+          <p>
+            A web-based recipe application designed
+            to organise recipes and provide users
+            with a simple platform to explore
+            and manage cooking ideas.
+          </p>
+
+          <div class="project-feature-list">
+            <span>Home &amp; About Pages</span>
+            <span>Recipe Management</span>
+            <span>CRUD Operations</span>
+            <span>Subscription</span>
+            <span>User Profile</span>
+          </div>
+
+          <div class="project-tech">
+            <span>PHP</span>
+            <span>CodeIgniter 4</span>
+            <span>MySQL</span>
+            <span>Bootstrap</span>
+          </div>
+        </div>
+
+      </article>
+
+    </div>
+  </div>
+</section>
+<!-- END PROJECTS SECTION -->
+
+
+      <!-- JOURNEY SECTION -->
+    <section class="section journey-section" id="journey">
+      <div class="container">
+
+        <div class="section-top reveal">
+          <span class="section-index">06 / MY JOURNEY</span>
+          <span class="section-rule"></span>
+        </div>
+
+        <div class="section-heading reveal">
+
+          <h2>
+            Learning, growing
+            <br>
+            <em>and creating.</em>
+          </h2>
+
+          <p>
+            My journey reflects my academic background,
+            creative experiences and continuous growth
+            towards becoming a secure software developer.
+          </p>
+
+        </div>
+
+        <div class="journey-list">
+
+          
+<!-- UNIVERSITY / DEGREE -->
+<article class="journey-item reveal">
+
+  <span class="journey-year">EDUCATION / CURRENT</span>
+
+  <div class="journey-content">
+
+    <span class="journey-category">UNDERGRADUATE</span>
+
+    <h3>
+      Bachelor of Computer Science
+      (Software Development) with Honours
+    </h3>
+
+    <p class="journey-place">
+      Universiti Sultan Zainal Abidin (UniSZA)
+    </p>
+
+    <p>
+      Currently pursuing my degree while developing
+      knowledge and practical skills in programming,
+      software development, database management and
+      computer security.
+    </p>
+
+    <!-- DEGREE GALLERY -->
+    <div class="diploma-gallery-heading">
+
+      <span>MY DEGREE JOURNEY</span>
+
+      <p>
+        A collection of memorable university experiences,
+        academic achievements, project presentations
+        and personal growth throughout my degree journey.
+      </p>
+
+    </div>
+
+    <div class="diploma-gallery">
+
+      <!-- IMAGE 1 -->
+      <figure class="diploma-photo">
+
+        <img
+          src="./assets/degree/IMG_4668.JPG"
+          alt="Faculty sports event">
+
+        <figcaption>
+          <strong>Faculty Activities</strong>
+          <span>University sports and team spirit</span>
+        </figcaption>
+
+      </figure>
+
+      <!-- IMAGE 2 -->
+      <figure class="diploma-photo">
+
+        <img
+          src="./assets/degree/3f78b2ee-f502-4549-96c5-56167857add4.JPG"
+          alt="WardrobeWise project presentation">
+
+        <figcaption>
+          <strong>Project Presentation</strong>
+          <span>Presenting my WardrobeWise FYP</span>
+        </figcaption>
+
+      </figure>
+
+      <!-- IMAGE 3 -->
+      <figure class="diploma-photo">
+
+        <img
+          src="./assets/degree/045e42b2-5c06-4901-8da1-4cab1c7d3af3.JPG"
+          alt="University group activity">
+
+        <figcaption>
+          <strong>University Memories</strong>
+          <span>Building friendships and teamwork</span>
+        </figcaption>
+
+      </figure>
+
+      <!-- IMAGE 4 -->
+      <figure class="diploma-photo">
+
+        <img
+          src="./assets/degree/DSC01461.JPG"
+          alt="Academic award presentation">
+
+        <figcaption>
+          <strong>Academic Recognition</strong>
+          <span>A memorable award presentation</span>
+        </figcaption>
+
+      </figure>
+
+      <!-- IMAGE 5 -->
+      <figure class="diploma-photo">
+
+        <img
+          src="./assets/degree/DSC04941.JPG"
+          alt="Dean's Award ceremony">
+
+        <figcaption>
+          <strong>Dean's Award</strong>
+          <span>Academic achievement, Semester 1 2025/2026</span>
+        </figcaption>
+
+      </figure>
+
+      <!-- IMAGE 6 -->
+      <figure class="diploma-photo">
+
+        <img
+          src="./assets/degree/IMG_2908.JPG"
+          alt="Working on portfolio development">
+
+        <figcaption>
+          <strong>Portfolio Development</strong>
+          <span>Learning and building my digital portfolio</span>
+        </figcaption>
+
+      </figure>
+
+    </div>
+    <!-- END DEGREE GALLERY -->
+
+  </div>
+
+  <span class="journey-star">✦</span>
+
+</article>
+<!-- END UNIVERSITY / DEGREE -->
+
+
+
+          <!-- DIPLOMA -->
+          <article class="journey-item reveal">
+
+            <span class="journey-year">EDUCATION / 2021 – 2024</span>
+
+            <div class="journey-content">
+
+              <span class="journey-category">DIPLOMA</span>
+
+              <h3>Diploma in Graphic Design</h3>
+
+              <p class="journey-place">
+                KPTM Batu Pahat
+              </p>
+
+              <p>
+                Graduated with a CGPA of 3.92, building
+                a strong foundation in visual communication,
+                creativity and digital design.
+              </p>
+
+              <!-- DIPLOMA GALLERY -->
+              <div class="diploma-gallery-heading">
+                <span>MY DIPLOMA HIGHLIGHTS</span>
+
+                <p>
+                  A collection of academic achievements,
+                  creative projects and memorable experiences.
+                </p>
+              </div>
+
+              <div class="diploma-gallery">
+
+                <figure class="diploma-photo">
+                  <img
+                    src="./assets/diploma/diploma-award.jpg"
+                    alt="Chief Executive Officer's Special Award">
+
+                  <figcaption>
+                    <strong>Special Academic Award</strong>
+                    <span>Chief Executive Officer's Special Award</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="diploma-photo">
+                  <img
+                    src="./assets/diploma/deans-list.jpg"
+                    alt="Dean's List certificates">
+
+                  <figcaption>
+                    <strong>Dean's List Achievement</strong>
+                    <span>Academic Excellence</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="diploma-photo">
+                  <img
+                    src="./assets/diploma/volunteer-exhibition.jpg"
+                    alt="Volunteer campaign exhibition">
+
+                  <figcaption>
+                    <strong>Volunteer Campaign</strong>
+                    <span>Creative Campaign Exhibition</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="diploma-photo">
+                  <img
+                    src="./assets/diploma/noir-beauty-project.png"
+                    alt="Noir Beauty graphic design project">
+
+                  <figcaption>
+                    <strong>Noir Beauty</strong>
+                    <span>Graphic Design Final Project</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="diploma-photo">
+                  <img
+                    src="./assets/diploma/arte-exhibition.jpg"
+                    alt="ARTE Graphic Art Exhibition">
+
+                  <figcaption>
+                    <strong>ARTE Exhibition</strong>
+                    <span>Graphic Art Exhibition</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="diploma-photo">
+                  <img
+                    src="./assets/diploma/street-photography.jpg"
+                    alt="Street photography assignment">
+
+                  <figcaption>
+                    <strong>Street Photography</strong>
+                    <span>Digital Photography Assignment</span>
+                  </figcaption>
+                </figure>
+
+              </div>
+              <!-- END DIPLOMA GALLERY -->
+
+            </div>
+
+            <span class="journey-star">✦</span>
+
+          </article>
+
+
+          <!-- SECONDARY EDUCATION -->
+          <article class="journey-item reveal">
+
+            <span class="journey-year">EDUCATION / 2016 – 2020</span>
+
+            <div class="journey-content">
+
+              <span class="journey-category">SECONDARY EDUCATION</span>
+
+              <h3>Secondary Education (SPM)</h3>
+
+              <p class="journey-place">
+                SMK (P) Bandaraya Kuala Lumpur
+              </p>
+
+              <p>
+                Actively participated in school activities,
+                including Girl Guides (Pandu Puteri), and
+                served as a school prefect, developing
+                leadership, teamwork and communication skills.
+              </p>
+
+              <!-- HIGH SCHOOL GALLERY -->
+              <div class="diploma-gallery-heading">
+                <span>MY HIGH SCHOOL MEMORIES</span>
+
+                <p>
+                  A collection of meaningful school memories,
+                  friendships and co-curricular experiences.
+                </p>
+              </div>
+
+              <div class="diploma-gallery">
+
+                <figure class="diploma-photo">
+                  <img
+                    src="./assets/highschool/1f01797b-76c7-4c17-bc39-1982925d45c5.JPEG"
+                    alt="High school friends gathering">
+
+                  <figcaption>
+                    <strong>School Memories</strong>
+                    <span>Memories with school friends</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="diploma-photo">
+                  <img
+                    src="./assets/highschool/3D01721E-3045-4D96-B0AF-F73917855A2B.JPEG"
+                    alt="School sports activity">
+
+                  <figcaption>
+                    <strong>Sports Activities</strong>
+                    <span>School co-curricular activities</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="diploma-photo">
+                  <img
+                    src="./assets/highschool/5c0fd5de-6cf9-4ec6-aa4d-57441a27d2d2.JPEG"
+                    alt="School group photograph">
+
+                  <figcaption>
+                    <strong>School Friendship</strong>
+                    <span>Unforgettable moments together</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="diploma-photo">
+                  <img
+                    src="./assets/highschool/6BE62E0E-BFF6-40B2-B9DF-3C8614AF650C.JPG"
+                    alt="Girl Guides school activity">
+
+                  <figcaption>
+                    <strong>Girl Guides</strong>
+                    <span>Co-curricular experience</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="diploma-photo">
+                  <img
+                    src="./assets/highschool/83122D15-F928-4822-BCD1-E02E86217AEA.JPEG"
+                    alt="School sports team">
+
+                  <figcaption>
+                    <strong>Sports &amp; Teamwork</strong>
+                    <span>Participation in school sports</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="diploma-photo">
+                  <img
+                    src="./assets/highschool/D2B05887-E756-4D40-860E-D871E8BFB9BB.JPEG"
+                    alt="School sports team group photograph">
+
+                  <figcaption>
+                    <strong>Team Spirit</strong>
+                    <span>School sports memories</span>
+                  </figcaption>
+                </figure>
+
+              </div>
+              <!-- END HIGH SCHOOL GALLERY -->
+
+            </div>
+
+            <span class="journey-star">✦</span>
+
+          </article>
+
+
+          <!-- WORK EXPERIENCE -->
+          <article class="journey-item reveal">
+
+            <span class="journey-year">WORK EXPERIENCE</span>
+
+            <div class="journey-content">
+
+              <span class="journey-category">
+                PROFESSIONAL EXPERIENCE
+              </span>
+
+              <h3>Graphic Design &amp; Junior Marketing</h3>
+
+              <p class="journey-place">ByHisDaisy</p>
+
+              <p>
+                Gained practical experience in graphic design,
+                visual content creation and marketing activities.
+                This experience helped me develop creativity,
+                communication skills, teamwork and an understanding
+                of brand presentation.
+              </p>
+
+              <!-- WORK EXPERIENCE GALLERY -->
+              <div class="diploma-gallery-heading">
+                <span>MY WORK EXPERIENCE HIGHLIGHTS</span>
+
+                <p>
+                  A collection of memorable experiences,
+                  creative activities and teamwork during
+                  my time at ByHisDaisy.
+                </p>
+              </div>
+
+              <div class="diploma-gallery">
+
+                <figure class="diploma-photo">
+                  <img
+                    src="./assets/work%20experience/8D119F9D-95AA-41AA-A6B5-E52887D51434.JPG"
+                    alt="ByHisDaisy team gathering">
+
+                  <figcaption>
+                    <strong>Team Experience</strong>
+                    <span>Creating memories with the team</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="diploma-photo">
+                  <img
+                    src="./assets/work%20experience/IMG_3290.jpg"
+                    alt="ByHisDaisy event participation">
+
+                  <figcaption>
+                    <strong>Event Participation</strong>
+                    <span>Representing the brand at an event</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="diploma-photo">
+                  <img
+                    src="./assets/work%20experience/IMG_3308.PNG"
+                    alt="Fashion product presentation">
+
+                  <figcaption>
+                    <strong>Product Presentation</strong>
+                    <span>Showcasing fashion collections</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="diploma-photo">
+                  <img
+                    src="./assets/work%20experience/IMG_3309.PNG"
+                    alt="Behind the scenes fashion photography">
+
+                  <figcaption>
+                    <strong>Photoshoot Session</strong>
+                    <span>Behind the scenes of content creation</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="diploma-photo">
+                  <img
+                    src="./assets/work%20experience/IMG_3310.PNG"
+                    alt="Fashion content creation">
+
+                  <figcaption>
+                    <strong>Fashion Content</strong>
+                    <span>Supporting fashion visual content</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="diploma-photo">
+                  <img
+                    src="./assets/work%20experience/IMG_3311.PNG"
+                    alt="Work experience activity">
+
+                  <figcaption>
+                    <strong>Work Activities</strong>
+                    <span>Memorable moments during work</span>
+                  </figcaption>
+                </figure>
+
+              </div>
+              <!-- END WORK EXPERIENCE GALLERY -->
+
+            </div>
+
+            <span class="journey-star">✦</span>
+
+          </article>
+
+
+          <!-- CAREER GOAL -->
+          <article class="journey-item reveal">
+
+            <span class="journey-year">CAREER GOAL</span>
+
+            <div class="journey-content">
+
+              <span class="journey-category">FUTURE ASPIRATION</span>
+
+              <h3>Secure Software Developer</h3>
+
+              <p class="journey-place">
+                Future Career Aspiration
+              </p>
+
+              <p>
+                Aspiring to combine software development
+                knowledge with security practices to build
+                reliable and secure applications.
+              </p>
+
+            </div>
+
+            <span class="journey-star">✦</span>
+
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    
+<!-- CONTACT SECTION -->
+<section class="section contact-section" id="contact">
+  <div class="container">
+
+    <div class="section-top reveal">
+      <span class="section-index">07 / GET IN TOUCH</span>
+      <span class="section-rule"></span>
+    </div>
+
+    <div class="contact-layout reveal">
+
+      <!-- LEFT: INTRODUCTION -->
+      <div class="contact-main">
+        <span class="contact-eyebrow">LET'S CONNECT</span>
+
+        <h2>
+          Let's create
+          <br>
+          something <em>meaningful.</em>
+        </h2>
+
+        <p class="contact-description">
+          Every great opportunity starts with a conversation.
+          Whether it is about software development, technology,
+          creative ideas or future collaborations, I would love
+          to hear from you.
         </p>
 
-    </footer>
+        <a href="mailto:dawiahahah@gmail.com"
+           class="button button-gold contact-button">
+          Start a conversation <span>↗</span>
+        </a>
+
+        <div class="contact-note">
+          <span class="contact-note-dot"></span>
+          Open to learning, collaboration and new opportunities.
+        </div>
+      </div>
+
+      <!-- RIGHT: CONTACT CARD -->
+      <div class="contact-card">
+
+        <div class="contact-card-top">
+          <span>CONTACT DETAILS</span>
+          <span class="contact-card-number">01 — 03</span>
+        </div>
+
+        <div class="contact-monogram">A.</div>
+
+        <h3>Nur Rabiah<br>Addawiah Idris.</h3>
+
+        <p class="contact-role">
+          Computer Science Student<br>
+          Aspiring Secure Software Developer
+        </p>
+
+        <div class="contact-divider"></div>
+
+        <a href="mailto:dawiahahah@gmail.com"
+           class="contact-link">
+          <span class="contact-link-icon">✉</span>
+          <span>
+            <small>EMAIL ME</small>
+            dawiahahah@gmail.com
+          </span>
+          <span class="contact-arrow">↗</span>
+        </a>
+
+        <a href="https://github.com/addaidris-boop"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="contact-link">
+          <span class="contact-link-icon">⌘</span>
+          <span>
+            <small>EXPLORE MY GITHUB</small>
+            addaidris-boop
+          </span>
+          <span class="contact-arrow">↗</span>
+        </a>
+
+        <div class="contact-card-footer">
+          BUILD WITH PURPOSE. CREATE WITH CARE.
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
 
 
-    <!-- ================= JAVASCRIPT ================= -->
+  </main>
 
-    <script src="script.js"></script>
 
-</body>
-</html>
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+
+      <a href="#home" class="footer-logo">
+        ADDA<span>.</span>
+      </a>
+
+      <p>
+        Designed &amp; developed by Nur Rabid Addawiah Idris.
+      </p>
+
+      <span class="footer-copyright">
+        © 2026 ALL RIGHTS RESERVED.
+      </span>
+
+    </div>
+  </footer>
